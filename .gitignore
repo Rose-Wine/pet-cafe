@@ -1,0 +1,11 @@
+﻿.vs/
+**/bin/
+**/obj/
+**/Data/
+tools/
+release/
+*.user
+*.suo
+*.db*
+login.dat
+*.pdb

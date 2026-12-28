@@ -1,0 +1,13 @@
+﻿Pet Café 2.0.1 for Windows
+
+A fresh installation starts with an empty local database. Choose a password and confirm it during setup. Enter that same password each time you open Pet Café. Keep the password safe. The login screen does not encrypt the database.
+
+Add a customer and a menu item before taking an order. Use HH:mm:ss for reservation times. The reports support printing and CSV export.
+
+Data is separate for each Windows account. With the app closed, back up the entire folder at
+%LOCALAPPDATA%\PetCafe\Data
+
+Updates and uninstallation leave that folder in place. Reinstalling with the same Windows account reuses your data and password. The demo has separate data.
+
+This app is a class project for local use. It does not sync to a server.
+

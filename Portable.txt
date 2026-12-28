@@ -1,0 +1,9 @@
+﻿Pet Café 2.0 • Offline demo
+
+Extract the entire ZIP to a writable folder. Open Pet_Cafe.exe on Windows 10 or 11 with .NET Framework 4.8 or later. Keep the DLLs and both architecture folders together.
+
+Sign in using demo (lowercase). This is a public demo login. Use fictional data only.
+
+The database includes 13 original menu items, sample customers, pets, a reservation and two orders. Choose the demo order date in the daily report. To try a reservation, enter the time as HH:mm:ss.
+
+To start again, extract a fresh copy into another folder. To keep your changes, close Pet Café and back up the Data folder. Extracting over an existing demo may overwrite its records.

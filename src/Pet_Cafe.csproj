@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E222591B-26B1-4A94-84AA-E16A910DAF7E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Pet_Cafe</RootNamespace>
+    <AssemblyName>Pet_Cafe</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_add_order.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_add_order.Designer.cs">
+      <DependentUpon>frm_add_order.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Cus_History.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Cus_History.Designer.cs">
+      <DependentUpon>frm_Cus_History.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Pet_management.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Pet_management.Designer.cs">
+      <DependentUpon>frm_Pet_management.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Welcome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Welcome.Designer.cs">
+      <DependentUpon>frm_Welcome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PU_cs_delete.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PU_cs_delete.Designer.cs">
+      <DependentUpon>PU_cs_delete.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PU_cus_add.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PU_cus_add.Designer.cs">
+      <DependentUpon>PU_cus_add.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Main_Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Main_Menu.Designer.cs">
+      <DependentUpon>frm_Main_Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="OrderTotals.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PU_cus_update.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PU_cus_update.Designer.cs">
+      <DependentUpon>PU_cus_update.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PU_M_add.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PU_M_add.Designer.cs">
+      <DependentUpon>PU_M_add.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PU_M_delete.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PU_M_delete.Designer.cs">
+      <DependentUpon>PU_M_delete.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PU_M_search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PU_M_search.Designer.cs">
+      <DependentUpon>PU_M_search.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PU_M_update.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PU_M_update.Designer.cs">
+      <DependentUpon>PU_M_update.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PU_Order_Confirm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PU_Order_Confirm.Designer.cs">
+      <DependentUpon>PU_Order_Confirm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PU_reservation_summary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PU_reservation_summary.Designer.cs">
+      <DependentUpon>PU_reservation_summary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Cus_List.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Cus_List.Designer.cs">
+      <DependentUpon>UC_Cus_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Menu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Menu.Designer.cs">
+      <DependentUpon>UC_Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Order.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Order.Designer.cs">
+      <DependentUpon>UC_Order.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Order_add.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Order_add.Designer.cs">
+      <DependentUpon>UC_Order_add.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Order_history.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Order_history.Designer.cs">
+      <DependentUpon>UC_Order_history.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_pets.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_pets.Designer.cs">
+      <DependentUpon>UC_pets.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_pets_Health.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_pets_Health.Designer.cs">
+      <DependentUpon>UC_pets_Health.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_pets_profile.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_pets_profile.Designer.cs">
+      <DependentUpon>UC_pets_profile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Report.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Report.Designer.cs">
+      <DependentUpon>UC_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Reservation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Reservation.Designer.cs">
+      <DependentUpon>UC_Reservation.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_add_order.resx">
+      <DependentUpon>frm_add_order.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Cus_History.resx">
+      <DependentUpon>frm_Cus_History.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Pet_management.resx">
+      <DependentUpon>frm_Pet_management.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Welcome.resx">
+      <DependentUpon>frm_Welcome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PU_cs_delete.resx">
+      <DependentUpon>PU_cs_delete.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PU_cus_add.resx">
+      <DependentUpon>PU_cus_add.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Main_Menu.resx">
+      <DependentUpon>frm_Main_Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="PU_cus_update.resx">
+      <DependentUpon>PU_cus_update.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PU_M_add.resx">
+      <DependentUpon>PU_M_add.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PU_M_delete.resx">
+      <DependentUpon>PU_M_delete.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PU_M_update.resx">
+      <DependentUpon>PU_M_update.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PU_Order_Confirm.resx">
+      <DependentUpon>PU_Order_Confirm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PU_reservation_summary.resx">
+      <DependentUpon>PU_reservation_summary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Cus_List.resx">
+      <DependentUpon>UC_Cus_List.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Menu.resx">
+      <DependentUpon>UC_Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Order.resx">
+      <DependentUpon>UC_Order.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Order_add.resx">
+      <DependentUpon>UC_Order_add.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Order_history.resx">
+      <DependentUpon>UC_Order_history.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_pets.resx">
+      <DependentUpon>UC_pets.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_pets_Health.resx">
+      <DependentUpon>UC_pets_Health.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_pets_profile.resx">
+      <DependentUpon>UC_pets_profile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Report.resx">
+      <DependentUpon>UC_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Reservation.resx">
+      <DependentUpon>UC_Reservation.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bear_bear.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\paw.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <ItemGroup>
+    <Reference Include="System.Data.SQLite"><HintPath>..\lib\System.Data.SQLite.dll</HintPath><Private>True</Private></Reference>
+    <Compile Include="Reports.cs" />
+    <EmbeddedResource Include="Schema.sql"><LogicalName>Schema.sql</LogicalName></EmbeddedResource>
+    <Content Include="..\lib\x86\SQLite.Interop.dll"><Link>x86\SQLite.Interop.dll</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="..\lib\x64\SQLite.Interop.dll"><Link>x64\SQLite.Interop.dll</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+  </ItemGroup>
+</Project>
