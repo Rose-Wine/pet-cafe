@@ -1,7 +1,8 @@
 ﻿[Setup]
 AppId=PetCafe.Offline.Desktop
 AppName=Pet Café
-AppVersion=2.0.1
+AppVersion=2.0.2
+SetupIconFile=src\Resources\PetCafe.ico
 DefaultDirName={localappdata}\Programs\PetCafe
 DefaultGroupName=Pet Café
 PrivilegesRequired=lowest
@@ -22,11 +23,12 @@ Source: "src\bin\Release\Pet_Cafe.exe.config"; DestDir: "{app}"; Flags: ignoreve
 Source: "src\bin\Release\System.Data.SQLite.dll"; DestDir: "{app}"; Flags: ignoreversion
 Source: "src\bin\Release\x86\SQLite.Interop.dll"; DestDir: "{app}\x86"; Flags: ignoreversion
 Source: "src\bin\Release\x64\SQLite.Interop.dll"; DestDir: "{app}\x64"; Flags: ignoreversion
+Source: "src\Resources\PetCafe.ico"; DestDir: "{app}"; Flags: ignoreversion
 Source: "installed.flag"; DestDir: "{app}"; Flags: ignoreversion
 Source: "Installed.txt"; DestDir: "{app}"; Flags: ignoreversion; AfterInstall: FinishLogin
 [Icons]
-Name: "{group}\Pet Café"; Filename: "{app}\Pet_Cafe.exe"; WorkingDir: "{app}"
-Name: "{userdesktop}\Pet Café"; Filename: "{app}\Pet_Cafe.exe"; WorkingDir: "{app}"; Tasks: desktopicon
+Name: "{group}\Pet Café"; Filename: "{app}\Pet_Cafe.exe"; WorkingDir: "{app}"; IconFilename: "{app}\PetCafe.ico"
+Name: "{userdesktop}\Pet Café"; Filename: "{app}\Pet_Cafe.exe"; WorkingDir: "{app}"; IconFilename: "{app}\PetCafe.ico"; Tasks: desktopicon
 [Run]
 Filename: "{app}\Pet_Cafe.exe"; Description: "Open Pet Café"; Flags: postinstall nowait skipifsilent
 [Code]
